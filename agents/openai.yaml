@@ -1,0 +1,4 @@
+interface:
+  display_name: "风景园林论文写作"
+  short_description: "辅助环境设计、风景园林研一课程论文改写与结构化表达。"
+  default_prompt: "帮我把这段环境设计/风景园林课程论文内容改得更自然、更专业，保持研一课程论文水平，不虚构事实。"
